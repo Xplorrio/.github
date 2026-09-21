@@ -43,6 +43,8 @@ Security reports are welcome and read. Please send them to the security address 
 
 **Govern.** Budgets and alerts, anomaly detection, scheduled reports, audit trails, SSO and SAML, role-based access down to individual accounts.
 
+Alerts can fire on an **included allowance being consumed**, not only on money spent. Where a plan covers usage up to a limit, the bill reads zero right up until it does not, so a spend threshold cannot warn you in time. Xplorr watches the allowance itself.
+
 **Kubernetes.** Cluster cost with efficiency, node, volume and commitment views, built on [OpenCost](https://www.opencost.io/), including a push-based collector for private clusters that cannot be reached inbound.
 
 ### What it connects to
@@ -53,7 +55,7 @@ Security reports are welcome and read. Please send them to the security address 
 | Kubernetes | Any cluster, via OpenCost |
 | AI | OpenAI, Anthropic |
 | Data and observability | Snowflake, Databricks, Datadog |
-| Developer | GitHub, including Actions minutes and Copilot seats |
+| Developer | GitHub, including Actions minutes by runner OS, Copilot seats and the included allowance you have consumed |
 
 Billing data can also be ingested from a [FOCUS](https://focus.finops.org/) export, the FinOps Foundation's open billing specification, so the numbers line up with whatever else reads your bill.
 
