@@ -4,9 +4,9 @@
 
 # Xplorr
 
-### Cloud cost intelligence for AWS, Azure, Google Cloud, Kubernetes and the tools billed beside them
+### Cloud cost and security for AWS, Azure, Google Cloud, Kubernetes, GitHub and Cloudflare
 
-Your cloud bill has waste hiding in it. Xplorr finds it, shows the working, and measures whether the fix actually landed in your next invoice.
+See what your cloud costs and where it is exposed. Xplorr finds the waste and the risks, ranks what to fix first, and measures whether a saving landed in your next invoice.
 
 [**Website**](https://xplorr.io) · [**Documentation**](https://docs.xplorr.io) · [**Console**](https://console.xplorr.io) · [**Status**](https://status.xplorr.io) · [**Pricing**](https://xplorr.io/pricing)
 
@@ -25,7 +25,7 @@ There is nothing to clone, no self-hosted edition, and no issue tracker for the 
 | You want to | Contact |
 |---|---|
 | See the product, or ask whether it fits | [hello@xplorr.io](mailto:hello@xplorr.io) |
-| Join the private beta | [beta@xplorr.io](mailto:beta@xplorr.io) |
+| Start on the Free plan | [console.xplorr.io](https://console.xplorr.io) |
 | Talk about pricing or a contract | [sales@xplorr.io](mailto:sales@xplorr.io) |
 | Get help as an existing customer | [support@xplorr.io](mailto:support@xplorr.io) |
 | Report a security issue | [security@xplorr.io](mailto:security@xplorr.io) |
@@ -45,34 +45,37 @@ Security reports are welcome and read. Please send them to the security address 
 
 Alerts can fire on an **included allowance being consumed**, not only on money spent. Where a plan covers usage up to a limit, the bill reads zero right up until it does not, so a spend threshold cannot warn you in time. Xplorr watches the allowance itself.
 
+**Secure.** Read only checks of AWS, Azure, Kubernetes, GitHub and Cloudflare, on Growth and Enterprise. Findings are ranked P1 to P4 by risk, grouped by the fix, and shown with what the resource costs. Covers exposed data, vulnerabilities, access keys, WAF traffic, risky changes, leaked secrets in GitHub and compliance views. Xplorr shows the fix; you apply it.
+
 **Kubernetes.** Cluster cost with efficiency, node, volume and commitment views, built on [OpenCost](https://www.opencost.io/), including a push-based collector for private clusters that cannot be reached inbound.
 
 ### What it connects to
 
 | Category | Sources |
 |---|---|
-| Cloud | AWS, Microsoft Azure, Google Cloud |
-| Kubernetes | Any cluster, via OpenCost |
-| AI | OpenAI, Anthropic |
-| Data and observability | Snowflake, Databricks, Datadog |
-| Developer | GitHub, including Actions minutes by runner OS, Copilot seats and the included allowance you have consumed |
+| Cloud | AWS and Microsoft Azure (cost and security), Google Cloud (cost) |
+| Kubernetes | Any cluster: cost via OpenCost, security via Trivy Operator |
+| AI | OpenAI, Anthropic, Cursor |
+| Data and observability | Snowflake, Databricks, Datadog, MongoDB Atlas, Confluent Cloud |
+| Edge and network | Cloudflare (cost and security) |
+| Developer | GitHub (cost and security), including Actions minutes by runner OS, Copilot seats and the included allowance you have consumed |
 
 Billing data can also be ingested from a [FOCUS](https://focus.finops.org/) export, the FinOps Foundation's open billing specification, so the numbers line up with whatever else reads your bill.
 
 ### How it connects
 
-Access is **read-only**. Xplorr reads billing and inventory; it does not hold permission to change or delete your infrastructure. Credentials are encrypted before storage and are never returned to the browser. AWS supports role assumption with an external ID, so no long-lived keys need to be shared.
+Access is **read-only**. Xplorr reads billing, inventory and, for Security, configuration; it does not hold permission to change or delete your infrastructure. Credentials are encrypted before storage and are never returned to the browser. AWS supports role assumption with an external ID, so no long-lived keys need to be shared.
 
 ### Beyond the console
 
-- **MCP server** at `mcp.xplorr.io`, so an AI assistant that speaks the [Model Context Protocol](https://modelcontextprotocol.io/) can query your cost data directly.
-- **Slack and Microsoft Teams app**, with a daily digest, alerts, and approval workflows in the channel where the decision gets made.
+- **MCP server** at `mcp.xplorr.io`, so an AI assistant that speaks the [Model Context Protocol](https://modelcontextprotocol.io/) can query your cost and security data directly.
+- **Slack alerts**, with a daily digest, through an incoming webhook.
 
 ---
 
 ## Status
 
-Xplorr is in **private beta** and is **free during the beta**. Paid plans are Starter, Growth and Enterprise; see [pricing](https://xplorr.io/pricing).
+Xplorr is **live**. Plans are Free, Growth and Enterprise; see [pricing](https://xplorr.io/pricing).
 
 Live service status is published at [status.xplorr.io](https://status.xplorr.io).
 
