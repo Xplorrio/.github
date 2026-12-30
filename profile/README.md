@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://xplorr.io/favicon.svg" width="72" alt="Xplorr" />
+<img src="https://xplorr.io/brand/xplorr-avatar-500.png" width="72" alt="Xplorr" />
 
 # Xplorr
 
@@ -95,7 +95,7 @@ If you want the people who build Xplorr to look at your cloud estate directly, t
 
 <div align="center">
 
-**[xplorr.io](https://xplorr.io)** · [Documentation](https://docs.xplorr.io) · [Security](https://xplorr.io/security) · [Privacy](https://xplorr.io/privacy) · [Terms](https://xplorr.io/terms)
+**[xplorr.io](https://xplorr.io)** · [Documentation](https://docs.xplorr.io) · [Security](https://xplorr.io/security) · [Privacy](https://xplorr.io/privacy) · [Terms](https://xplorr.io/tos)
 
 A [CloudDrove](https://clouddrove.com) product
 
